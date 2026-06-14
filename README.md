@@ -229,15 +229,6 @@ Completed a project-based internship focused on offensive security operations, v
 
 ---
 
-# GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=IamTilak&theme=tokyonight&no-frame=true&column=4"/>
-
-</div>
-
----
 
 # Contribution Activity
 
@@ -249,15 +240,6 @@ Completed a project-based internship focused on offensive security operations, v
 
 ---
 
-# Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/IamTilak/IamTilak/output/github-contribution-grid-snake-dark.svg"/>
-
-</div>
-
----
 
 # Current Focus
 
