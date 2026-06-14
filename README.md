@@ -1,5 +1,3 @@
-# <div align="center">Tilaksingh Rana</div>
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Tilaksingh%20Rana&fontSize=48&fontColor=ffffff&color=0:312e81,50:6d28d9,100:4c1d95&animation=fadeIn&fontAlignY=38"/>
