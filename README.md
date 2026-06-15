@@ -133,6 +133,64 @@ Developed an AI-enhanced vulnerability scanner capable of generating attack payl
 </details>
 
 ---
+<details>
+<summary><b>🚀 CRYST Recon – Bug Bounty Recon Framework</b></summary>
+
+### Overview
+
+CRYST Recon is a fast reconnaissance automation framework designed for bug bounty hunters and security researchers. It automates asset discovery, URL collection, parameter extraction, JavaScript analysis, sensitive file discovery, and vulnerability-focused pattern matching.
+
+| Category    | Details                                                           |
+| ----------- | ----------------------------------------------------------------- |
+| Stack       | Bash, Subfinder, Assetfinder, Httpx, Katana, Gau, Waybackurls, GF |
+| Scale       | Large Attack Surface Enumeration                                  |
+| Performance | Automated Recon Pipeline                                          |
+| Security    | XSS, SQLi, SSRF, LFI, Open Redirect Discovery                     |
+| Impact      | Accelerates Manual Vulnerability Hunting                          |
+| Repository  | https://github.com/IamTilak/CRYST-Recon                           |
+
+### Key Features
+
+* Subdomain Enumeration
+* Live Host Detection
+* URL Collection
+* Parameter Extraction
+* JavaScript Discovery
+* Sensitive File Discovery
+* GF Pattern Matching
+* Runtime Statistics
+
+### Workflow
+
+```text
+Subfinder
+   ↓
+Assetfinder
+   ↓
+Httpx
+   ↓
+Katana
+   ↓
+Gau
+   ↓
+Waybackurls
+   ↓
+Parameter Extraction
+   ↓
+JavaScript Discovery
+   ↓
+Sensitive File Discovery
+   ↓
+GF Pattern Matching
+   ↓
+Manual Testing
+```
+
+### Why I Built It
+
+I built CRYST Recon to automate repetitive reconnaissance tasks performed during bug bounty hunting and penetration testing. The framework streamlines the reconnaissance phase and helps security researchers spend more time analyzing vulnerabilities rather than collecting data.
+
+</details>
 
 # Experience
 
