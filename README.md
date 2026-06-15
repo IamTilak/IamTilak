@@ -192,6 +192,8 @@ I built CRYST Recon to automate repetitive reconnaissance tasks performed during
 
 </details>
 
+---
+
 # Experience
 
 ## Ethical Hacking & Cybersecurity Intern | Netrinix Academy
