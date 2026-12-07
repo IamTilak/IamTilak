@@ -124,7 +124,7 @@ AI-powered web application security scanner designed to identify modern vulnerab
 | Performance | Automated Detection Engine    |
 | Security    | SQLi, XSS, SSRF, JWT Testing  |
 | Impact      | Reduced Manual Testing Effort |
-| Repository  | https://github.com/IamTilak   |
+| Repository  | https://github.com/IamTilak/ai-web-vulnerability-scanner   |
 
 ### Project Description
 
